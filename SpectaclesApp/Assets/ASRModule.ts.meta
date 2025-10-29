@@ -1,0 +1,44 @@
+- !<AssetImportMetadata/1329bdb7-24fa-49f9-9282-3068d975382e>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> f0354e83-0185-438e-9817-6270b00f0b4e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> f0354e83-0185-438e-9817-6270b00f0b4e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 93346562-60e6-44e4-bf0e-62020487d6cc
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/93346562-60e6-44e4-bf0e-62020487d6cc>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 909425c3-c970-48fa-a7ce-ad8c964b9faa
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    drawingComponent: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - drawingComponent: !<MappingBased.AssignableType> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType drawingComponent

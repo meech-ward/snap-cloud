@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/314cdaf9-5eb3-47fd-a809-621c62dfb634>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> e9f56c1d-4e70-40f2-bc1a-9cc9d609742e
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> e9f56c1d-4e70-40f2-bc1a-9cc9d609742e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 5ba70f51-3b56-4384-a2f9-27081e491369
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/5ba70f51-3b56-4384-a2f9-27081e491369>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: da0aa05e-11d8-4129-ac5b-217435acdf8d
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    prefab: false
+    supabase: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - prefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      supabase: !<MappingBased.AssignableType> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.ObjectPrefab prefab
+    - // @input AssignableType supabase

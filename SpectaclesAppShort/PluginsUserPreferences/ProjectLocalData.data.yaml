@@ -1,0 +1,6 @@
+data:
+  externalSources:
+    - 4e9eda8c-2f7a-4323-adc1-961de0545e02: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Text3DMaterial/Resources/text_3d.ss_graph
+    - 55319af8-5bfc-414f-9db4-d0f5246d14dc: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/Fonts/Resources/Fonts/Cutive Mono.ttf
+    - cc955dd2-76e5-4d3d-b697-f429f5a0d1fe: /Applications/Lens Studio.app/Contents/JsPlugins/PresetsRegistry/Assets/TypeScript/Resources/Untitled TypeScript.ts
+    - ef3b55b5-23f3-4381-8cd8-e4500cc09b24: /Users/supa-sam/Library/Preferences/Snap/Lens Studio/LibraryComponents/SupabaseClient@0.0.10/SupabaseClient.lspkg

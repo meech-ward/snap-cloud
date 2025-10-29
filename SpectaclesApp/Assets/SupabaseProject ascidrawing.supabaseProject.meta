@@ -1,0 +1,16 @@
+- !<AssetImportMetadata/9592bd3d-af1f-4e08-ab46-a6bfc1540257>
+  ImportedAssetIds:
+    SupabaseProject: !<reference> 3f638284-23cd-4361-ab43-ffef33e38f2c
+  ImporterName: SupabaseProjectImporter
+  PrimaryAsset: !<reference> 3f638284-23cd-4361-ab43-ffef33e38f2c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000

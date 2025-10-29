@@ -1,0 +1,58 @@
+- !<ObjectPrefab/ed63f648-3cff-4a2c-8632-75da2933bc71>
+  PackagePath: ""
+  objects:
+    - !<own> cd3aceac-a38e-46ad-8a0c-c0439a6a26e1
+  LazyLoading: false
+  RetainAssets: true
+- !<Text3D/8f6c325c-8d4c-4e40-8530-5133b6bb69ed>
+  PrefabRemaps:
+    []
+  Name: Text3D
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 4b7de158-4369-468e-8503-0c9e8c74c630
+  Text: ":)"
+  Editable: false
+  ShowEditingPreview: true
+  TouchHandler: !<reference> 00000000-0000-0000-0000-000000000000
+  SizeToFit: false
+  FontSize: 48
+  ExtrusionDepth: 0.400000
+  ExtrudeDirection: Both
+  Font: !<reference> fd73c668-99ad-4ba7-928e-58d3c53da0fc
+  LayoutRect:
+    left: -7.500000
+    bottom: -2.250000
+    right: 7.500000
+    top: 2.250000
+  OverflowVertical: Overflow
+  OverflowHorizontal: Overflow
+  AdvancedLayout: !<TextAdvancedLayout>
+    ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+    LetterSpacing: 0.000000
+    LineSpacing: 1.000000
+    CapitalizationOverride: None
+  EnableBatching: false
+- !<SceneObject/cd3aceac-a38e-46ad-8a0c-c0439a6a26e1>
+  PrefabRemaps:
+    - 8f6c325c-8d4c-4e40-8530-5133b6bb69ed: 8f6c325c-8d4c-4e40-7acf-aecc49449612
+    - cd3aceac-a38e-46ad-8a0c-c0439a6a26e1: cd3aceac-a38e-46ad-75f3-3fbc6595d91e
+  Name: Text3D
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 14.132643, z: 16.789558}
+    Rotation: {x: 180.000000, y: 4.554734, z: 180.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 8f6c325c-8d4c-4e40-8530-5133b6bb69ed
